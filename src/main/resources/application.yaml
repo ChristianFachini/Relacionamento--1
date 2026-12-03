@@ -1,0 +1,23 @@
+server:
+  port: 8081
+
+
+spring:
+  application:
+    name: api_biblioteca
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3307/biblioteca
+    username: root
+    password: 123@mudar
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
